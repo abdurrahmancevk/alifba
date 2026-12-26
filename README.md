@@ -47,12 +47,12 @@ Tavsiye ettiğimiz bu nizam ile, bilgisayarların Elifba harflerinin işleme man
 
 Harfler yer aldığı **0x06** Unicode tablosunda, doğrudan bağlantılı formuyla **(Mesela: ﺑ)** tutulmalıdır. Yalın hali ayriyeten icab eden harflere sadece bir kod yeri daha ayrılır **(Mesela: ب)**. Klavye ile yazarken, arka planda kompleks AI veya font işleme otomasyonları çalışmaz. İmla mantığı şu standarda tabidir:
 
-* Kullanıcı klavyede bir harfe bastığı an, ekranda beliren glif doğrudan kendinden sonrakiyle birleşmeye hazır olan tek asli formdur (بـ). Harfler ilave edildikçe tabii olarak birbirinin elini tutar.
+* Kullanıcı klavyede bir harfe bastığı an, ekranda beliren glif doğrudan kendinden sonrakiyle birleşmeye hazır olan tek asli formdur (ﺑــ). Harfler ilave edildikçe tabii olarak birbirinin elini tutar.
 
 * Kullanıcı bağlantılı bir harfi yalın bırakmak isterse; süslü biten harflerin (ج, ح, خ, س, ش, ص, ض, ع, غ, ق, ن, ه, ي gibi) bu varyasyonlarına standart klavye usulündeki gibi Shift tuşu kombinasyonuyla ulaşabilir.
 
 **Mevcut Unicode:** 5 farklı kod / 4 farklı karakter.  
-**Olması Gereken:** Sadece 1 temel kod (ﺑ) ve 1 adet final varyasyon kodu. (İkinci varyasyonu yoksa tek kod)
+**Olması Gereken:** Sadece 1 temel kod (**ﺑ**) ve 1 adet final varyasyon kodu. (İkinci varyasyonu yoksa tek kod)
 
 *Yazının estetik görünmesi için kullanılan diğer formlar (alt alta gelen ve birbirinin içine geçen estetik harf ligatürleri), "Presentation Forms" sırasında yer alabilir. Bu usulün tatbik edilmesiyle estetik formlar dahi, mevcut ayrılan alandan çok daha az yer kaplar.*
 
