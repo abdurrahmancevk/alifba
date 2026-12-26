@@ -45,31 +45,31 @@ Tavsiye ettiğimiz bu nizam ile, bilgisayarların Elifba harflerinin işleme man
 
 ### Unicode Cetveli
 
-Harfler yer aldığı **0x06** Unicode tablosunda, doğrudan bağlantılı formuyla **(Mesela: بـ)** tutulmalıdır. Yalın hali ayriyeten icab eden harflere sadece bir kod yeri daha ayrılır **(Mesela: ب)**. Klavye ile yazarken, arka planda kompleks AI veya font işleme otomasyonları çalışmaz. İmla mantığı şu standarda tabidir:
+Harfler yer aldığı **0x06** Unicode tablosunda, doğrudan bağlantılı formuyla **(Mesela: ﺑ)** tutulmalıdır. Yalın hali ayriyeten icab eden harflere sadece bir kod yeri daha ayrılır **(Mesela: ب)**. Klavye ile yazarken, arka planda kompleks AI veya font işleme otomasyonları çalışmaz. İmla mantığı şu standarda tabidir:
 
 * Kullanıcı klavyede bir harfe bastığı an, ekranda beliren glif doğrudan kendinden sonrakiyle birleşmeye hazır olan tek asli formdur (بـ). Harfler ilave edildikçe tabii olarak birbirinin elini tutar.
 
 * Kullanıcı bağlantılı bir harfi yalın bırakmak isterse; süslü biten harflerin (ج, ح, خ, س, ش, ص, ض, ع, غ, ق, ن, ه, ي gibi) bu varyasyonlarına standart klavye usulündeki gibi Shift tuşu kombinasyonuyla ulaşabilir.
 
 **Mevcut Unicode:** 5 farklı kod / 4 farklı karakter.  
-**Olması Gereken:** Sadece 1 temel kod (بـ) ve 1 adet final varyasyon kodu. (İkinci varyasyonu yoksa tek kod)
+**Olması Gereken:** Sadece 1 temel kod (ﺑ) ve 1 adet final varyasyon kodu. (İkinci varyasyonu yoksa tek kod)
 
 *Yazının estetik görünmesi için kullanılan diğer formlar (alt alta gelen ve birbirinin içine geçen estetik harf ligatürleri), "Presentation Forms" sırasında yer alabilir. Bu usulün tatbik edilmesiyle estetik formlar dahi, mevcut ayrılan alandan çok daha az yer kaplar.*
 
 ### Dijital Estetik ve Mobil Desteği
 
-* Mobil klavyelerde, cümle başlarında harfleri otomatik olarak büyük harfe dönüştürmesi mantığına *(Optional Capitalization)* benzer şekilde; kullanıcı **uzanan bir harf** girip **harf olmayan** bir karaktere bastığında, uzanan harf otomatiken yalın formuyla değişir.
+* Mobil klavyelerde, cümle başlarında harfleri otomatik olarak büyük harfe dönüştürmesi mantığına *(Optional Capitalization)* benzer şekilde; kullanıcı **uzanan bir harf** girip **harf olmayan** bir karaktere bastığında, uzanan harf otomatiken yalın formuyla değişebilir.
 
 * Unicode cetvelindeki Tatweel (ـ) karakteri yerine klavyedeki standart nokta (.) yahut alt çizgi (_) kullanılabilir. Alt çizgi yahut nokta, birleşmeye hazır harflerin arasında bulunduğunda, zaten keşide manzarasına tabii olarak kavuşacaktır.
 
-* Sırayla Lam ve Elif yazınca Lamelif karakteri olur, bu sayede bu karakter tek seferde silinir. Birleşen ama ikinci hali olmayan harften hemen sonra virgül getirdiğimizde, harf sondaki halini alır. Harf tek bir karaktere dönüştüğü için tek seferde silinebilir.
+* Sırayla Lam ve Elif yazınca Lamelif karakteri olabilir, bu sayede bu karakter tek seferde silinir. Birleşen ama ikinci hali olmayan harften hemen sonra virgül getirdiğimizde, harf sondaki halini alır. Harf tek bir karaktere dönüştüğü için tek seferde silinebilir.
 
 ### Matbaa Devri Kabil-i Tatbik
-Bugün teklif ettiğimiz bu usul, matbaanın dünyaya ilk yayıldığı zaman kullanılabilir ve Elifba dijital çağa yıllar evvelinden girebilirdi.
+Bugün teklif ettiğimiz bu usul, matbaanın dünyaya ilk yayıldığı zaman kullanılabilir ve Elifbamız dijital çağa yıllar evvelinde girebilirdi.
 
 * Bu usul matbaa devrinde tatbik edilseydi, kurşun kalıplar iki geometrik standarda indirgenirdi: Hem sağ hem sol kenara sıfırlanmış Uzayan Form (baş ve orta form için tek kalıp) ve sadece sağ kenara sıfırlanıp sol ucu harfin kendi estetik Yalın Formu (son ve yalın form için tek kalıp). Böylece kalıplar birbirini ezmeden, puzzle gibi uç uca birleşebilir.
 
-* Ancak o devirde, dünyevi menfaatini korumak isteyen statükocu bir kesim yüzünden, imkan kısıtlandı. Matbaayı getirenler ise hattatlık tekelinin tesiriyle, harflerin fıtri ve akıcı tabiatini katlederek onları 4 ayrı parçaymış gibi hantal ve suni bir standarda mahkum etti. Çirkin ve okunaksız rika hattı, matbaanın geç gelmesinden mütevellit ortaya çıkmıştır. Bugün Unicode'un lüzumsuz yer tuttuğu bu kambur, asırlar evvel üretilen o çıkarcı refleksin dijital dünyaya sızmış bir kalıntısıdır.
+* Ancak o devirde, dünyevi menfaatini korumak isteyen statükocu azınlık yüzünden, imkan kısıtlandı. Matbaayı getirenler ise hattatlık tekelinin tesiriyle, harflerin fıtri ve akıcı tabiatini katlederek onları 4 ayrı parçaymış gibi hantal ve suni bir standarda mahkum etti. Çirkin ve okunaksız rika hattı, matbaanın geç gelmesinden mütevellit ortaya çıkmıştır. Bugün Unicode'un lüzumsuz yer tuttuğu bu kambur, asırlar evvelindeki çıkarcı refleksin dijital dünyaya sızmış bir kalıntısıdır.
 
 *İlk Türkçe Daktilonun (1913) imal edilmesiyle bu vetire hızlanabilirdi. Ancak bu daktilonun on yıl sonra (1924) topraklarımıza ulaşması ve hemen ardından yapılan siyasi tahrifat sebebiyle hayata geçirilememiş; Harflerimiz, 200 yıllık hantal bir standarda sıkışmıştır.*
 
@@ -164,7 +164,7 @@ Klasik Elifbada ötreyi temsil eden Vav'ı, asli Vav'dan tefrik etmek için, Zai
 * Arapçadan gelen **قرآن**، **أول**، **ألبت**، **أما** kelimeleri, Kürtçede قُرعان، عَوِل، هَلبَت، هَما şeklinde okunur.
 
 ### Harflerin Fonetik Aslı ve Cihan-Şümul Elifba Birliği
-Meşhur bir inanışın aksine, elifbadaki harflerin büyük bir kısmı Arap diline mahsus olmayıp, global ses dünyasına hitap etmektedir. Dil ilmi ve fonetik ekseninde tedkik edildiğinde, hakiki manada münhasıran Arapçaya ait sayılabilecek tek harf Dad **ض** harfine dahi bazı dillerde ses olarak tevafuk edilebilir. Arapçada bulunan diğer Hı **خ**, Peltek Se **ث** veya Ha **ح** gibi sesler, Kafkas, Latin, Slav ve Cermen dilleri gibi Arapça ile bizzat akrabalığı bulunmayan dillerde bünyeten mevcuttur.
+Meşhur bir inanışın aksine, elifbadaki harflerin büyük bir kısmı Arap diline mahsus olmayıp, global ses dünyasına hitap etmektedir. Dil ilmi ve fonetik eksende tedkik edildiğinde, münhasıran Arapçaya aid sayılabilecek tek harf olan Dad **ض** harfine dahi bazı dillerde ses olarak tevafuk edilebilir. Arapçada bulunan diğer Hı **خ**, Peltek Se **ث** veya Ha **ح** gibi sesler, Kafkas, Latin, Slav ve Cermen dilleri gibi Arapça ile bizzat akrabalığı bulunmayan dillerde bünyeten mevcuttur.
 
 Nitekim Latin Alfabesindeki "H" harfi, etimolojik olarak Ha **ح** harfiyle aynı tarihi köke dayanmaktadır (Fenike Het harfi). Bu cihan şümul irtibatlar göz önünde bulunduğunda, elifbayı belli coğrafyalara hapsetmek yerine, seslerin global ortaklığına esnek ve akil bir imla nizamı elzemdir.
 
@@ -174,8 +174,7 @@ Nitekim Latin Alfabesindeki "H" harfi, etimolojik olarak Ha **ح** harfiyle ayn�
 | --- | --- |
 | A | ا |
 | B | ب |
-| C | څ (bazan خ\ك)|
-| Ç | چ (bazan س\ش)|
+| C | چ\څ (bazan س\ش\خ\ك)|
 | D | د |
 | E | ه (bazan ا\ى\ع) |
 | F | ف |
@@ -212,7 +211,7 @@ Aşağıdaki klavye düzeni Microsoft altyapısı (MSKLC) kullanılarak hazırla
 ---
 ## 5. BU NİZAMIN FAİDELERİ
 
-1. **Data Tasarrufu:** Unicode standartlarında İslam dünyası için ayrılan yüzlerce karakterlik hantal alan, sadece birkaç on karaktere düşerek dijital depolama ve veritabanı boyutlarını küçültecektir.
+1. **Data Tasarrufu:** Unicode standartlarında İslam dünyası için ayrılan yüzlerce karakterlik hantal alan, sadece birkaç on karaktere düşerek dijital depolamayı hafifletecektir.
 2. **AI ve NLP Hızı:** Dil modelleri (LLM) ve suni zeka algoritmaları, Elifba tabanlı metinleri işlerken çok daha hızlı tabii dil işleme (NLP) yapabilecektir.
 3. **Font Tasarım Kolaylığı:** Hat (font) tasarımcıları, binlerce glif üretmek yerine sadece temel bağlantı formlarına terekküz edebilecektir.
 
