@@ -221,4 +221,4 @@ Aşağıdaki klavye düzeni Microsoft altyapısı (MSKLC) kullanılarak hazırla
 
 Klavyenin Windows kurulum dosyasını (`setup.exe`) ve kaynak kodlarını (`islami.klc`) tek bir paket halinde *[buradan](https://github.com/Abdurrahmancv/alifba)* indirebilirsiniz.
 
-*([👉 KLAVYEYİ VE COĞRAFYALARI BİRLEŞTİREN SOFTWARE'I HEMEN TECRÜBE EDİN 👈](https://abdurrahmancv.github.io/alifba))*
+*([👉 KLAVYEYİ VE COĞRAFYALARI BİRLEŞTİREN SOFTWARE'I HEMEN TECRÜBE EDİN 👈](https://abdurrahmancevk.github.io/alifba))*
