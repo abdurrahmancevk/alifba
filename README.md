@@ -7,28 +7,28 @@
 ---
 ## 1. VİZYONUMUZ: "Adem'in Oğulları İlmi Zeminde Buluşmalı"
 
-Bu proje, kürevi savaşların ve politik kutuplaşmaların anlamsızlığına inanan; insanlığın dürüstlük, samimiyet ve iyi niyetle ortak bir ilmi zeminde buluşmasını hedefleyen cihan-şümul bir medeniyet hareketidir. Bizi birleştiren en güçlü unsur İslam'dır.
+Bu proje, kürevi savaşların ve politik kutuplaşmaların anlamsızlığına inanan; insanlığın dürüstlük, samimiyet ve iyi niyetle ortak bir ilmi zeminde buluşmasını hedefleyen cihan-şümul bir medeniyet hareketidir. Bizi birleştiren yegane unsur İslam'dır.
 
 Dünyadaki halklar kendi dillerine mahsus seslerini koruyarak, dijital dünyada ortak bir elifba çatısı altında birleşebilirler. Bu sistem, dillerin aslına sadık kalarak, kıraati kolaylaştıran bir "orta yol" çözümüdür.
 
 ### Neden Elifba
 
-Bu evrensel nizamda nihai hedefimiz, tüm dilleri bu ortak elifba çatısı altında birleştirmektir. Bu noktada akla şu sual gelebilir: "Neden Çin, Japon, Hind yazıları veya Yunan, Latin, Kiril alfabeleri değil de Elifba?"
+Bu evrensel nizamda nihai hedefimiz, tüm dilleri bu ortak elifba çatısı altında birleştirmektir. 
 
 * **Birinci Sebep:** Arapça, bilhassa Fushâ, vahy-i ilahinin nazil olduğu Kur'an-ı Kerim dilidir. Her bir İslam neferinin zihnen, ruhen ve ilmen hakim olması gereken, İslam alemini manen birbirine bağlayan yegane ortak bağdır. Kur'an-ı Kerim bu hatla yazılmıştır.
-* **Teknik Sebep:** Doğu Asya (Çin, Japon vb.) yazı sistemleri kendine mahsus gelişmiştir. Arap elifbası ise dünyadaki tüm alfabelerin atası kabul edilen Fenike harflerine en sadık kalan, karakter yapısıyla en yaygın, pratik ve geometrik forma sahip yazı sistemidir.
+* **Teknik Sebep:** Arap elifbası dünyadaki tüm alfabelerin atası kabul edilen Fenike harflerine en sadık kalan, karakter yapısıyla en yaygın, pratik ve geometrik forma sahip yazı sistemidir.
 
 Bu yönüyle Elifba, insanlığın ortak yazı mirasını uzun vadede taşımak adına en makul "orta yol" prensipidir.
 
 ---
 ## 2. MEVCUT SİSTEMİN ZAAFİYETİ VE MİMARİ ÇÖZÜM
 
-Unicode standartlarında, Elifba tabanlı diller (Türkçe, Kürtçe, Farsça, Urduca, Arapça..) ekrana basılırken hantal bir yapı kullanılır:
+Unicode standardında, Elifba tabanlı diller (Türkçe, Kürtçe, Farsça, Urduca, Arapça..) ekrana basılırken hantal bir yapı kullanılır:
 
 - **0x06 Sırası (Standard Kodlar):** Harflerin sadece ham karakter değerini tutar.
 - **Presentation Forms (Takdim Şekilleri / 0xFB50 - 0xFEFF Sırası):** Harfin başta, ortada, sonda veya yalın olduğunu hesaplaması için yüzlerce gereksiz alan işgal eder.
 
-Bu durum veritabanlarında yer kaplar ve OpenType mimarları için hantal yazılım algoritmaları doğurur. Son yüzyılda süregelen "Arap harflerinde 4 farklı yazılış formu vardır, öğrenmesi zordur" iddiası bir yanılgıdan ibarettir.
+Bu durum hantal yazılım algoritmaları doğurur. Son yüzyılda süregelen "Arap harflerinde 4 farklı yazılış formu vardır, öğrenmesi zordur" iddiası bir yanılgıdan ibarettir.
 
 
 
@@ -82,11 +82,11 @@ Bazı dillerin imla meselatını çözen tasarruf hamleleri yapılmıştır.
 
 ### Okutucu Unsurlar
 
-* Elif `ا` harfi Türkçede "a" sesi verir. Kürtçede (Elif) aynı sesi verir.
-* Ye `ی` harfi Türkçede "ê/î" sesi verir. Kürtçede (Yê) aynı sesi verir.
-* Vav `و` harfi Türkçede "o/u" sesi verir, bazan "v" sesi için de kullanılır. Kürtçede (Waw) sadece "ô/û" sesi verir.
+* Elif `ا` harfi Türkçede "a" sesi verir. Kürtçede aynı sese tekabül eder.
+* Ye `ی` harfi Türkçede "ê/î" sesi verir. Kürtçede aynı sese tekabül eder.
+* Vav `و` harfi Türkçede "o/u" sesi verir, bazan "v" sesi için de kullanılır. Kürtçede sadece "ô/û" sesi verir.
 
-*Harflerin asli sesleri yukarıdaki gibidir ancak Türkçede; ince harf bulunan kelimelerde Elif uzun "e", Vav uzun "ö/ü" gibi, kalın harf bulunan kelimelerde Ya uzun "a/ı" gibi okunabilir.*
+*Harflerin asli sesleri yukarıdaki gibidir ancak Türkçe telaffuzda; ince harf bulunan kelimelerde Elif uzun "e", Vav uzun "ö/ü" gibi okunurken, kalın harf bulunan kelimelerde Ya uzun "a/ı" gibi okunabilir.*
 
 Kaidenin netleşmesi için bazı emsal aşağıda ifade edilmiştir:
 
@@ -100,9 +100,9 @@ Kaidenin netleşmesi için bazı emsal aşağıda ifade edilmiştir:
 
 Türkçedeki ses geçişleri (okutucu uyumlarını) ek bir karaktere ihtiyaç duymadan, harfin kendi tabiatıyla (kalınlık-incelik mevzuuyla) tabii olarak çözmesidir. Temel harekelerin asli ses karşılıkları şöyledir:
 
-* Üstün `ـَ` harekesi Türkçede "e" sesini (Azerbaycandaki açık *ə* gibi) verir. Kürtçede (Fethe) aynı sesi verir.
-* Esre `ـِ` harekesi Türkçede "i" sesini verir. Kürtçede (Kesre) aynı sesi verir.
-* Ötre `ـُ` harekesi Türkçede "ö/ü" sesi verir, ancak tanzimat devrinde, Türkçe asıllı kelimelerde ötre yerine vav kullanılmıştır. Kürtçede (Zemme) "ue/ui" sesini verir.
+* Üstün `ـَ` harekesi Türkçede "e" sesini (Azerbaycandaki açık *ə* gibi) verir. Kürtçede aynı sese tekabül eder.
+* Esre `ـِ` harekesi Türkçede "i" sesini verir. Kürtçede aynı sese tekabül eder.
+* Ötre `ـُ` harekesi Türkçede "ö/ü" sesi verir. Kürtçede aynı sese (ue/ui) tekabül eder.
 
 *Harekelerin asli sesleri yukarıdaki gibidir ancak Türkçede; kalın harf veya uzatma harfi (Elif/Vav) bulunan kelimelerde Üstün kısa "a", Esre kısa "ı", Ötre kısa "o/u" gibi okunabilir.*
 
@@ -115,9 +115,9 @@ Türkçedeki ses geçişleri (okutucu uyumlarını) ek bir karaktere ihtiyaç du
 * Kalın okutuculu Türkçe asıllı kelimelerde kapalı u sesi için ötre kullanılabilir: **قُل** (kul), **قول** (kol).
 * İnce okutuculu Türkçe asıllı kelimelerde açık ö sesi için vav kullanılabilir: **گُل** (gül), **گول** (göl).
 
-Bu tabii fonetik esneklik sayesinde, bilgisayarın metin okuma (TTS) motorları, harfin kalınlık-incelik sınıfına bakarak harekenin ses değerini yapay zekaya ihtiyaç duymadan, saf matematikal bir algoritmayla doğru telaffuz edebilir.
+Harekelerin kalınlaşması yahut okutucu harflerin incelmesi bir kaide değildir, kiraatin tabii akışının neticesidir.
 
-*Harekelerin kalınlaşması yahut okutucu harflerin incelmesi bir kaide değildir, kiraatin tabii akışının neticesidir.*
+*Tarih boyu Türkçe asıllı kelimelerde üstünü, ötreyi, esreyi temsilen elif, vav, ya harfleri kullanılsa da Tanzimat gibi suni müdahaleler neticesi bu usul absürd şekilde artmıştır.
 
 
 
@@ -128,24 +128,24 @@ Klasik Elifbada ötreyi temsil eden Vav'ı, asli Vav'dan tefrik etmek için, Zai
 **Türkçe Emsal:**
 
 * Vav ile اوردی (ordu), سور (sur), كوشه (köşe), كوفی (küfi).
-* Ötre ile عࢫمر (ömer), اࢫست (üst), نࢫقطه (nokta), طࢫغرࢫل (tuğrul).
+* Ötre ile عࢫمر (ömer), اࢫست (üst), طࢫقز (dokuz), طࢫغرࢫل (tuğrul).
 
 **Misalên Kurdî:**
 
 * Waw ile اوستا(ôste), شࢫور(şûr), دوست(dôst), هࢫور(hûr).
 * Zemme ile خࢫستن(xwestin), خࢫين(xwîn), خࢫار(xwar), گࢫه(goh), دࢫهو(duhô).
 
-### Jay (ژ) Harfinin Tasfiyesi
+### Jay (ژ) Harfinin Türkçe'den Tasfiyesi
 
-* Türkçenin dil bünyesinde Je (ژ) sesinin müstakil bir harf olarak temsil edilmesine hacet yoktur. Jay harfine Kürdce gibi İrani dillerde hacet olsa da, Türkçede bu ses ج ve bazan ز\ش harfleriyle ifade edilebilir. (Mesela: شارز\شارج "şarj", جاله "jale", جندارمه "jandarma") Lakin ڤ sesi, Türkçe için elzemdir.
+* Türkçenin dil bünyesinde Je (ژ) sesinin müstakil bir harf olarak temsil edilmesine hacet yoktur. Jay harfine Kürdce gibi İrani dillerde hacet olsa da, Türkçede bu ses ج ve bazan ز\ش harfleriyle ifade edilebilir. (Mesela: شارز\شارج "şarj", جاله "jale", جندارمه "jandarma".)
 * Jay (ژ) ve Va (ڤ) harfleri, başka bir dildeki kelimeyi referans verirken, kelimenin orijinal lafzı muhafaza etmek maksadıyla kullanılabilir. Fakat resmi Türkçe imlasında bu harfler kullanılmaz.
 
 ### İmale Çözümü
 
 * İmale hem Kürtçe'de hem de Türkçe'de bulunan bir okutucudur ve ی (Ya) harfiyle ifade edilir.
-* Ye Harfi Türkçede `kesre "ı/i"`, `imale "e"` ve halis `ya "y"` sesi için kullanılır. Bu üç okutucuyu imlada ayırmak maksadıyla kesre için يـ ى formu, imale için ىـ ى formu ve saf Ya için يـ ي formu kullanılabilir: ييل(yıl), قير(kır), كير(kir), اخلاقى(ahlakı), اخلاقي(ahlaki), ڤىرش(veriş), دىيش(deyiş), گىج(geç), گىجه(gece), اىرش(eriş), اىركن(erken), دعوى(dava), معنى(mana), هوى(heva), فتوى(fetva), موسى(musa), عيسى(isa), مصطفى(mustafa).
+* Ya Harfi Türkçede `kesre "ı/i"`, `imale "e"` ve halis `ya "y"` sesi için kullanılır. Bu üç okutucuyu imlada ayırmak maksadıyla kesre için يـ ى formu, imale için ىـ ى formu ve saf Ya için يـ ي formu kullanılabilir: ييل(yıl), قير(kır), كير(kir), اخلاقى(ahlakı), اخلاقي(ahlaki), گچش(geçiş), دىيش(deyiş), گىج(geç), گىجه(gece), اىركن(erken), دعوى(dava), معنى(mana), هوى(heva), فتوى(fetva), موسى(musa), عيسى(isa), مصطفى(mustafa).
 
-### Havayla Okunan He (ه) Formu
+### Nefes Mümessili He (ه) Formu
 
 **Urduca ve Kürtçe Aspirasyon Çözümü:** Urducadaki "Du Çeşm He" (ھ) harfine ayrı bir harf olarak ihtiyaç yoktur. Kelimelerde aspirasyonu (hava üfleyerek okumayı) göstermek için sıradan **"ه"** harfi kafidir.
 
@@ -164,18 +164,18 @@ Klasik Elifbada ötreyi temsil eden Vav'ı, asli Vav'dan tefrik etmek için, Zai
 * Arapçadan gelen **قرآن**، **أول**، **ألبت**، **أما** kelimeleri, Kürtçede قُرعان، عَوِل، هَلبَت، هَما şeklinde okunur.
 
 ### Harflerin Fonetik Aslı ve Cihan-Şümul Elifba Birliği
-Meşhur bir inanışın aksine, elifbadaki harflerin büyük bir kısmı Arap diline mahsus olmayıp, global ses dünyasına hitap etmektedir. Dil ilmi ve fonetik ekseninde tedkik edildiğinde, hakiki manada münhasıran Arapçaya ait sayılabilecek tek harf Dad **ض** harfidir. Yine de bu harfe bazı dillerde ses olarak tevafuk edilebilir. Arapçada bulunan diğer Hı **خ**, Peltek Se **ث** veya Ha **ح** gibi sesler, Kafkas, Latin, Slav ve Cermen dilleri gibi Arapça ile bizzat akrabalığı bulunmayan dillerde bünyeten mevcuttur. 
+Meşhur bir inanışın aksine, elifbadaki harflerin büyük bir kısmı Arap diline mahsus olmayıp, global ses dünyasına hitap etmektedir. Dil ilmi ve fonetik ekseninde tedkik edildiğinde, hakiki manada münhasıran Arapçaya ait sayılabilecek tek harf Dad **ض** harfine dahi bazı dillerde ses olarak tevafuk edilebilir. Arapçada bulunan diğer Hı **خ**, Peltek Se **ث** veya Ha **ح** gibi sesler, Kafkas, Latin, Slav ve Cermen dilleri gibi Arapça ile bizzat akrabalığı bulunmayan dillerde bünyeten mevcuttur.
 
-Nitekim Latin Alfabesindeki "H" harfi, tarihi ve etimolojik olarak Ha **ح** harfiyle aynı Fenike harfine dayanmaktadır (Het). Bu cihan-şümul irtibatlar göz önünde bulunduğunda, elifbayı belli coğrafyalara hapsetmek yerine, seslerin global ortaklığına esnek ve akil bir imla nizamı elzemdir.
+Nitekim Latin Alfabesindeki "H" harfi, etimolojik olarak Ha **ح** harfiyle aynı tarihi köke dayanmaktadır (Fenike Het harfi). Bu cihan şümul irtibatlar göz önünde bulunduğunda, elifbayı belli coğrafyalara hapsetmek yerine, seslerin global ortaklığına esnek ve akil bir imla nizamı elzemdir.
 
 * Rumi dillerden gelen kelimeler bu standarda göre imla edilmelidir:
 
 | Rumi | Arabi |
 | --- | --- |
 | A | ا |
-| B | ب (bazan ڤ) |
-| C | خ (bazan ق\ك) |
-| Ç | چ (bazan س\ش) |
+| B | ب |
+| C | څ (bazan خ\ك)|
+| Ç | چ (bazan س\ش)|
 | D | د |
 | E | ه (bazan ا\ى\ع) |
 | F | ف |
@@ -186,7 +186,7 @@ Nitekim Latin Alfabesindeki "H" harfi, tarihi ve etimolojik olarak Ha **ح** har
 | K | ك |
 | L | ل |
 | M | م |
-| N | ن (bazan ڭ\ڠ) |
+| N | ن |
 | O | و (bazan ع) |
 | P | پ (bazan ف) |
 | Q | ق |
@@ -196,14 +196,14 @@ Nitekim Latin Alfabesindeki "H" harfi, tarihi ve etimolojik olarak Ha **ح** har
 | U | ࢫ |
 | V | ڤ |
 | W | و |
-| X | كس (bazan خ\ش) |
+| X | كس (bazan څ\ش) |
 | Y | ي |
-| Z | ز (bazan ص\ژ) |
+| Z | ز (bazan ص) |
 
 ---
 ## 4. DİJİTAL MÜHENDİSLİK: KLAVYE TUŞ DÜZENİ
 
-Bu vizyon, Microsoft altyapısı (MSKLC) ile derlenmiş ve çalışan bir yazılım teknolojisidir. Standard Q klavyesindeki kas hafızası aynen korunmuştur. Klavyenin bu versiyonu mevcut Unicode sistemine ve Türkçe Q düzenine, tam uyumlu tasarlanmıştır:
+Aşağıdaki klavye düzeni Microsoft altyapısı (MSKLC) kullanılarak hazırlanmıştır. Klavyenin bu versiyonu mevcut Unicode sistemine ve Türkçe Q düzenine, tam uyumlu tasarlanmıştır:
 
 ### İslami Klavye Microsoft Tuş Haritası:
 
@@ -213,13 +213,13 @@ Bu vizyon, Microsoft altyapısı (MSKLC) ile derlenmiş ve çalışan bir yazıl
 ## 5. BU NİZAMIN FAİDELERİ
 
 1. **Data Tasarrufu:** Unicode standartlarında İslam dünyası için ayrılan yüzlerce karakterlik hantal alan, sadece birkaç on karaktere düşerek dijital depolama ve veritabanı boyutlarını küçültecektir.
-2. **AI ve NLP Hızı:** Büyük dil modelleri (LLM) ve suni zeka algoritmaları, Elifba tabanlı metinleri işlerken çok daha hızlı tabii dil işleme (NLP) yapabilecektir.
-3. **Font Tasarım Kolaylığı:** Hat (font) tasarımcıları, binlerce glif üretmek yerine sadece temel bağlantı formlarına odaklanabilecektir.
+2. **AI ve NLP Hızı:** Dil modelleri (LLM) ve suni zeka algoritmaları, Elifba tabanlı metinleri işlerken çok daha hızlı tabii dil işleme (NLP) yapabilecektir.
+3. **Font Tasarım Kolaylığı:** Hat (font) tasarımcıları, binlerce glif üretmek yerine sadece temel bağlantı formlarına terekküz edebilecektir.
 
 *Bu teklif, dijital ortografide tasarruf ve global standardizasyon sağlamak gayesiyle açık kaynak olarak tartışmaya sunulmuştur.*
 
 ### İndirme
 
-Bu sistemin çalışır haldeki Windows kurulum dosyasını (`setup.exe`) ve kaynak kodlarını (`islami.klc`) tek bir paket halinde, kendi aranızdaki yazışmalarda bu standardı kullanmak için *[buradan](https://github.com/Abdurrahmancv/alifba)* indirebilirsiniz:
+Klavyenin Windows kurulum dosyasını (`setup.exe`) ve kaynak kodlarını (`islami.klc`) tek bir paket halinde *[buradan](https://github.com/Abdurrahmancv/alifba)* indirebilirsiniz.
 
-*([👉 KLAVYEYİ VE COĞRAFYALARI BİRLEŞTİREN YAZILIMI HEMEN TECRÜBE EDİN 👈](https://abdurrahmancv.github.io/alifba))*
+*([👉 KLAVYEYİ VE COĞRAFYALARI BİRLEŞTİREN SOFTWARE'I HEMEN TECRÜBE EDİN 👈](https://abdurrahmancv.github.io/alifba))*
